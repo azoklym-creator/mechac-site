@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Page 3 – Les listes HTML</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2a5298;
+            border-left: 5px solid #2a5298;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* LISTES DE BASE */
+        ul, ol, dl {
+            margin-left: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* RETRAIT */
+        .retrait {
+            list-style-position: outside;
+        }
+
+        .pas_de_retrait {
+            list-style-position: inside;
+            padding-left: 0;
+        }
+
+        /* LISTES NON ORDONNÉES */
+        .cercle {
+            list-style-type: circle;
+        }
+
+        .carre {
+            list-style-type: square;
+        }
+
+        .rien {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        /* LISTES ORDONNÉES */
+        .commence_a_zero {
+            list-style-type: decimal-leading-zero;
+        }
+
+        .lettres_minuscules {
+            list-style-type: lower-alpha;
+        }
+
+        .chiffres_romains {
+            list-style-type: upper-roman;
+        }
+
+        .lettres_grecques {
+            list-style-type: lower-greek;
+        }
+
+        /* DEFINITION LIST */
+        dt {
+            font-weight: bold;
+            color: #1e3c72;
+        }
+
+        dd {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>PAGE 3 : LES LISTES EN HTML</h1>
+
+    <h2>Listes non ordonnées simples</h2>
+    <ul>
+        <li>Fraises</li>
+        <li>Framboises</li>
+        <li>Cerises</li>
+    </ul>
+
+    <h2>Listes ordonnées simples</h2>
+    <ol>
+        <li>Je me lève</li>
+        <li>Je mange et je bois</li>
+        <li>Je retourne me coucher</li>
+    </ol>
+
+    <h2>Liste de définitions</h2>
+    <dl>
+        <dt>Chat</dt>
+        <dd>Animal à 4 pattes qui fait « Miaou ! »</dd>
+
+        <dt>Chien</dt>
+        <dd>Animal à 4 pattes qui fait « Ouaf Ouaf ! »</dd>
+
+        <dt>Prof de maths</dt>
+        <dd>Personne qui enseigne des choses que personne ne comprend</dd>
+    </dl>
+
+    <h2>Listes avec et sans retrait</h2>
+    <p>Voici une liste avec retrait (par défaut) :</p>
+    <ul class="retrait">
+        <li>Liste<br>à puces</li>
+        <li>Ligne 1<br>Ligne 2</li>
+        <li>Le texte est décalé sur la droite</li>
+    </ul>
+
+    <p>Voici une liste sans retrait :</p>
+    <ul class="pas_de_retrait">
+        <li>Liste<br>à puces</li>
+        <li>Ligne 1<br>Ligne 2</li>
+        <li>Le texte n’est pas décalé sur la droite</li>
+    </ul>
+
+    <h2>Styles de listes non ordonnées</h2>
+    <p>Style par défaut (<em>disc</em>) :</p>
+    <ul>
+        <li>Liste</li>
+        <li>à</li>
+        <li>puces</li>
+    </ul>
+
+    <p>Style <em>circle</em> :</p>
+    <ul class="cercle">
+        <li>Liste</li>
+        <li>à</li>
+        <li>puces</li>
+    </ul>
+
+    <p>Style <em>square</em> :</p>
+    <ul class="carre">
+        <li>Liste</li>
+        <li>à</li>
+        <li>puces</li>
+    </ul>
+
+    <p>Sans puces (<em>none</em>) :</p>
+    <ul class="rien">
+        <li>Liste</li>
+        <li>à</li>
+        <li>puces</li>
+    </ul>
+
+    <h2>Styles de listes ordonnées</h2>
+    <p>Style <em>decimal</em> :</p>
+    <ol>
+        <li>Un</li>
+        <li>Deux</li>
+        <li>Trois</li>
+        <li>Quatre</li>
+    </ol>
+
+    <p>Style <em>decimal-leading-zero</em> :</p>
+    <ol class="commence_a_zero">
+        <li>Un</li>
+        <li>Deux</li>
+        <li>Trois</li>
+        <li>Quatre</li>
+    </ol>
+
+    <p>Style <em>lower-alpha</em> :</p>
+    <ol class="lettres_minuscules">
+        <li>Un</li>
+        <li>Deux</li>
+        <li>Trois</li>
+        <li>Quatre</li>
+    </ol>
+
+    <p>Style <em>upper-roman</em> :</p>
+    <ol class="chiffres_romains">
+        <li>Un</li>
+        <li>Deux</li>
+        <li>Trois</li>
+        <li>Quatre</li>
+    </ol>
+
+    <p>Style <em>lower-greek</em> :</p>
+    <ol class="lettres_grecques">
+        <li>Un</li>
+        <li>Deux</li>
+        <li>Trois</li>
+        <li>Quatre</li>
+    </ol>
+
+</div>
+
+</body>
+</html>
